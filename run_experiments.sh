@@ -10,3 +10,4 @@ python3 scripts/09_fig_p3.py
 python3 scripts/10_labelfree_groups.py
 python3 scripts/11_labelfree_more.py
 python3 scripts/12_coral_check.py
+python3 scripts/13_report_figures.py
