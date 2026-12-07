@@ -1,0 +1,9 @@
+data/librittsp/wav/
+data/librittsp/.done_groups/
+data/119/
+# AI-Hub 119 데이터에서 나온 특징 (약관상 재배포 불가)
+features/V_mfcc.npy
+features/V_index.csv
+# 다시 만들 수 있는 큰 메타데이터 (01 스크립트)
+data/librittsp/meta_parts/
+data/librittsp/metadata_all_clean.csv

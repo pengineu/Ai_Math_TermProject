@@ -1,0 +1,30 @@
+{
+ "actual": 2.1542156778011794,
+ "pred": 2.1644328064961993,
+ "male": {
+  "shift_pred": 8.155,
+  "shift_act": 8.116,
+  "width_pred": 0.772,
+  "width_act": 0.913,
+  "ce_pred": 4.745,
+  "ce_act": 4.725
+ },
+ "female": {
+  "shift_pred": 4.473,
+  "shift_act": 4.48,
+  "width_pred": 0.621,
+  "width_act": 0.727,
+  "ce_pred": 0.002,
+  "ce_act": 0.002
+ },
+ "pred_boot_95ci": [
+  2.101,
+  2.238
+ ],
+ "align_coral": {
+  "ce": 0.497,
+  "acc": 0.801,
+  "acc_M": 0.793,
+  "acc_F": 0.808
+ }
+}

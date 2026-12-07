@@ -1,0 +1,36 @@
+{
+ "actual": 2.1542156778011794,
+ "A_single_c_A": {
+  "pred": 1.87,
+  "rel_error": 0.132
+ },
+ "B_single_coral": {
+  "pred": 2.164,
+  "rel_error": 0.005
+ },
+ "C_logit_median": {
+  "pred": 2.019,
+  "rel_error": 0.063,
+  "group_acc_vs_true_gender": 0.795
+ },
+ "D_logit_gmm": {
+  "pred": 1.856,
+  "rel_error": 0.138,
+  "group_acc_vs_true_gender": 0.801
+ },
+ "E_centered_classify": {
+  "pred": 2.036,
+  "rel_error": 0.055,
+  "group_acc_vs_true_gender": 0.793
+ },
+ "F_em_from_E": {
+  "pred": 2.273,
+  "rel_error": 0.055,
+  "group_acc_vs_true_gender": 0.778
+ },
+ "oracle_true_labels": {
+  "pred": 2.223,
+  "rel_error": 0.032,
+  "group_acc_vs_true_gender": 1.0
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "actual": 2.1542156778011794,
+ "median_split": {
+  "pred": 2.018536840398712,
+  "group_matches_true_gender": 0.7945205479452054,
+  "rel_error": 0.0629829402880196
+ },
+ "gmm": {
+  "pred": 2.935174838715729,
+  "group_matches_true_gender": 0.49688667496886674,
+  "share_female_group": 0.2521793275217933,
+  "rel_error": 0.3625259851936827
+ },
+ "oracle_true_labels": 2.223493134298322
+}
